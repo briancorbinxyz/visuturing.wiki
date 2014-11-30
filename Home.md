@@ -9,7 +9,7 @@ VisuTuring lets you...
 
 - Simulate Turing Machines / Automata...
 
-![Turing Machine Simulation](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.04.19.png)
+![Turing Machine Simulation](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.03.18.png)
 
 ![Advanced Turing Machine Simulation](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.12.40.png)
 
