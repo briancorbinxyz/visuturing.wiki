@@ -1,19 +1,20 @@
 Welcome to the VisuTuring wiki!
+===============================
 
 VisuTuring lets you...
 
-Create Turing Machines...
+- Create Turing Machines...
 
-![VisuTuring Diagram Editor](images/Screen Shot 2014-11-30 at 23.04.19.png)
+![VisuTuring Diagram Editor](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.04.19.png)
 
-Simulate Turing Machines / Automata...
+- Simulate Turing Machines / Automata...
 
-![Turing Machine Simulation](images/Screen Shot 2014-11-30 at 23.04.19.png)
+![Turing Machine Simulation](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.04.19.png)
 
-![Advanced Turing Machine Simulation](images/Screen Shot 2014-11-30 at 23.12.40.png)
+![Advanced Turing Machine Simulation](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.12.40.png)
 
-Simulate The Human Computer...
+- Simulate The Human Computer...
 
-![The Human Computer](images/Screen Shot 2014-11-30 at 23.04.56.png)
+![The Human Computer](https://www.github.com/MannakaNoKodomo/visuturing/raw/master/images/Screen Shot 2014-11-30 at 23.04.56.png)
 
 Happy Simulating!
