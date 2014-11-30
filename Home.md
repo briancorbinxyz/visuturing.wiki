@@ -1,0 +1,19 @@
+Welcome to the VisuTuring wiki!
+
+VisuTuring lets you...
+
+Create Turing Machines...
+
+![VisuTuring Diagram Editor](images/Screen Shot 2014-11-30 at 23.04.19.png)
+
+Simulate Turing Machines / Automata...
+
+![Turing Machine Simulation](images/Screen Shot 2014-11-30 at 23.04.19.png)
+
+![Advanced Turing Machine Simulation](images/Screen Shot 2014-11-30 at 23.12.40.png)
+
+Simulate The Human Computer...
+
+![The Human Computer](images/Screen Shot 2014-11-30 at 23.04.56.png)
+
+Happy Simulating!
